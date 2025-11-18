@@ -1,0 +1,193 @@
+// Mock news data matching the Google Doc structure
+export const mockNewsData = [
+  {
+    news_id: "NEWS001",
+    title: "EU Approves €2.4B Investment in Cross-Border Rail Infrastructure",
+    date_added: "2025-11-15",
+    publish_date: "2025-11-14",
+    article_id: "EU-RAIL-2025-001",
+    tags: ["EU", "Infrastructure", "Funding"],
+    categories: ["Infrastructure", "Policy"],
+    source_url: "https://example.com/eu-rail-investment",
+    author: "European Commission Press",
+    summary: "The European Union has approved a massive €2.4 billion investment package aimed at upgrading cross-border rail connections across 12 member states, with focus on ETCS deployment.",
+    full_content: "In a landmark decision, the European Union has greenlit a comprehensive €2.4 billion investment package dedicated to modernizing cross-border rail infrastructure. The initiative, part of the Connecting Europe Facility (CEF), will prioritize the deployment of the European Train Control System (ETCS) across key corridors including the Rhine-Alpine and Baltic-Adriatic routes. The funding will be distributed over the next five years, with initial projects beginning in Q2 2026. This represents one of the largest single commitments to railway interoperability in EU history.",
+    status: "New",
+    used_in_newsletter: null,
+    date_used: null,
+    notes: ""
+  },
+  {
+    news_id: "NEWS002",
+    title: "Siemens Unveils Next-Generation ETCS Level 3 Onboard System",
+    date_added: "2025-11-15",
+    publish_date: "2025-11-13",
+    article_id: "TECH-SIEMENS-2025-042",
+    tags: ["Siemens", "ETCS", "Technology", "Germany"],
+    categories: ["Technology", "Rolling Stock"],
+    source_url: "https://example.com/siemens-etcs-l3",
+    author: "Railway Gazette",
+    summary: "Siemens Mobility has launched its latest ETCS Level 3 onboard equipment, featuring AI-powered diagnostics and reduced weight for improved energy efficiency.",
+    full_content: "Siemens Mobility has officially unveiled its fourth-generation ETCS Level 3 onboard system at InnoTrans 2025. The new Trainguard MT Gen 4 features integrated artificial intelligence for predictive maintenance, reducing unplanned downtime by up to 40% according to early trials. The system weighs 25% less than its predecessor while offering enhanced processing power for hybrid Level 2/Level 3 operation. German operator Deutsche Bahn has already committed to equipping 500 locomotives with the new technology starting in 2026.",
+    status: "New",
+    used_in_newsletter: null,
+    date_used: null,
+    notes: ""
+  },
+  {
+    news_id: "NEWS003",
+    title: "UK Network Rail Reports 95% ETCS Reliability on East Coast Main Line",
+    date_added: "2025-11-15",
+    publish_date: "2025-11-12",
+    article_id: "UK-NR-2025-156",
+    tags: ["UK", "Network Rail", "ETCS", "Performance"],
+    categories: ["Infrastructure", "Technology"],
+    source_url: "https://example.com/uk-etcs-reliability",
+    author: "Network Rail",
+    summary: "Network Rail's quarterly report shows ETCS Level 2 achieving 95% reliability on the digitalized sections of the East Coast Main Line, exceeding targets.",
+    full_content: "Network Rail has published impressive reliability figures for its ETCS Level 2 deployment on the East Coast Main Line (ECML). The system has achieved 95.3% availability over the past quarter, surpassing the 93% target set for the pilot phase. The 80-kilometer digitalized section between Doncaster and York has handled over 12,000 train movements with only minor disruptions, mostly related to driver familiarization rather than technical faults. The success has led to approval for accelerating the rollout to the remaining 200 kilometers of the ECML, with completion now scheduled for 2028 instead of 2030.",
+    status: "Selected",
+    used_in_newsletter: null,
+    date_used: null,
+    notes: "Great example of successful ETCS deployment - worth highlighting as a case study"
+  },
+  {
+    news_id: "NEWS004",
+    title: "Indian Railways Launches Kavach ATCS Rollout Plan for 5,000 Route-km",
+    date_added: "2025-11-14",
+    publish_date: "2025-11-13",
+    article_id: "IN-IR-2025-089",
+    tags: ["India", "Kavach", "Safety", "Deployment"],
+    categories: ["Technology", "Infrastructure"],
+    source_url: "https://example.com/kavach-rollout",
+    author: "Indian Railways Press",
+    summary: "Indian Railways announces ambitious plan to deploy indigenous Kavach automatic train protection system across 5,000 route-kilometers by 2027.",
+    full_content: "The Indian Railways Board has unveiled an accelerated deployment plan for Kavach, India's indigenous Automatic Train Protection system comparable to ETCS Level 2. The system will be installed on 5,000 route-kilometers of high-density corridors by March 2027, covering key routes including Delhi-Mumbai and Delhi-Kolkata. Unlike previous incremental approaches, the new plan includes comprehensive driver training programs and simultaneous trackside and onboard installation to minimize disruption. The project represents a ₹12,000 crore ($1.4B USD) investment in railway safety technology.",
+    status: "New",
+    used_in_newsletter: null,
+    date_used: null,
+    notes: ""
+  },
+  {
+    news_id: "NEWS005",
+    title: "Swiss Federal Railways Completes ETCS Migration Ahead of Schedule",
+    date_added: "2025-11-14",
+    publish_date: "2025-11-11",
+    article_id: "CH-SBB-2025-034",
+    tags: ["Switzerland", "SBB", "ETCS", "Migration"],
+    categories: ["Infrastructure", "Technology"],
+    source_url: "https://example.com/sbb-etcs-complete",
+    author: "SBB Press Office",
+    summary: "Swiss Federal Railways (SBB) announces successful completion of nationwide ETCS Level 2 migration, becoming the first country to fully transition from legacy signaling.",
+    full_content: "Swiss Federal Railways (SBB) has achieved a historic milestone by completing the nationwide transition to ETCS Level 2, making Switzerland the first country to fully decommission legacy signaling systems on its entire network. The final legacy signal was switched off on November 10, 2025, on the Lausanne-Geneva corridor. The 15-year migration project involved equipping 3,200 route-kilometers of track and 1,800 vehicles. SBB reports that the new system has already reduced headways by 20% on busy corridors and improved punctuality to 94.5%, the highest in the network's history.",
+    status: "New",
+    used_in_newsletter: null,
+    date_used: null,
+    notes: ""
+  },
+  {
+    news_id: "NEWS006",
+    title: "Alstom Wins €450M Contract for ETCS Retrofit of French TGV Fleet",
+    date_added: "2025-11-13",
+    publish_date: "2025-11-12",
+    article_id: "FR-ALSTOM-2025-078",
+    tags: ["France", "Alstom", "TGV", "Retrofit"],
+    categories: ["Rolling Stock", "Technology"],
+    source_url: "https://example.com/alstom-tgv-etcs",
+    author: "Alstom Press",
+    summary: "Alstom secures major contract to retrofit 300 TGV trainsets with ETCS Level 2, enabling cross-border operations across Europe.",
+    full_content: "Alstom has been awarded a €450 million contract by SNCF to retrofit 300 TGV trainsets with ETCS Level 2 capability. The project will run from 2026 to 2031 and includes both TGV Réseau and Duplex variants. The retrofit will enable seamless cross-border high-speed operations into Germany, Spain, and Italy without the need for legacy signaling systems. Each trainset will receive the latest Atlas 200 onboard computer with multi-system capability. SNCF estimates that the upgrade will reduce journey times on international routes by up to 15 minutes by eliminating border system changeovers.",
+    status: "New",
+    used_in_newsletter: null,
+    date_used: null,
+    notes: ""
+  },
+  {
+    news_id: "NEWS007",
+    title: "Australian Rail Track Corporation Trials First ETCS Regional Implementation",
+    date_added: "2025-11-13",
+    publish_date: "2025-11-10",
+    article_id: "AU-ARTC-2025-023",
+    tags: ["Australia", "ETCS", "Trial"],
+    categories: ["Technology", "Infrastructure"],
+    source_url: "https://example.com/australia-etcs-trial",
+    author: "ARTC Communications",
+    summary: "Australia begins its first ETCS Level 2 trial on a 50km freight corridor in New South Wales, marking the country's entry into European signaling standards.",
+    full_content: "The Australian Rail Track Corporation (ARTC) has commenced the country's first ETCS Level 2 trial on a 50-kilometer section of the Hunter Valley coal network in New South Wales. This marks a significant shift from traditional Australian signaling practices toward European standards. The trial, using equipment from Bombardier and Thales, will run for 12 months and involves 20 freight locomotives. ARTC is evaluating ETCS as a potential standard for future interstate freight corridors, particularly for planned high-speed freight routes where increased capacity and reliability are critical.",
+    status: "New",
+    used_in_newsletter: null,
+    date_used: null,
+    notes: ""
+  },
+  {
+    news_id: "NEWS008",
+    title: "ERA Publishes Updated ETCS Baseline 4 Specifications with Enhanced Cybersecurity",
+    date_added: "2025-11-12",
+    publish_date: "2025-11-11",
+    article_id: "EU-ERA-2025-012",
+    tags: ["ERA", "Standards", "Cybersecurity", "ETCS Baseline 4"],
+    categories: ["Technology", "Policy"],
+    source_url: "https://example.com/era-baseline4",
+    author: "European Union Agency for Railways",
+    summary: "The European Union Agency for Railways releases ETCS Baseline 4 R2 specifications featuring enhanced cybersecurity protocols and improved interoperability.",
+    full_content: "The European Union Agency for Railways (ERA) has published the updated ETCS Baseline 4 Release 2 specifications, introducing significant enhancements to cybersecurity in railway signaling. The new baseline includes mandatory encryption for radio block center communications, intrusion detection systems, and secure boot requirements for onboard computers. Additionally, Baseline 4 R2 improves interoperability with legacy systems and reduces the complexity of hybrid Level 2/3 operations. The specifications will become mandatory for new installations from January 2027, with a five-year migration period for existing systems.",
+    status: "Used",
+    used_in_newsletter: "NEWSLETTER_001",
+    date_used: "2025-11-01",
+    notes: ""
+  },
+  {
+    news_id: "NEWS009",
+    title: "Spanish Renfe Reports €30M Savings from ETCS-Enabled Traffic Optimization",
+    date_added: "2025-11-12",
+    publish_date: "2025-11-09",
+    article_id: "ES-RENFE-2025-067",
+    tags: ["Spain", "Renfe", "Efficiency", "Cost Savings"],
+    categories: ["Technology", "Infrastructure"],
+    source_url: "https://example.com/renfe-savings",
+    author: "Renfe Press Office",
+    summary: "Spanish operator Renfe attributes €30 million in annual operational savings to ETCS-enabled traffic management and energy optimization.",
+    full_content: "Renfe, Spain's national railway operator, has reported €30 million in annual operational savings directly attributable to ETCS Level 2 deployment on its high-speed network. The savings come from three main sources: reduced energy consumption through optimized braking curves (40% of savings), increased line capacity allowing more services without infrastructure expansion (35%), and reduced maintenance costs from eliminating trackside signals (25%). The operator's traffic management center in Madrid now uses real-time ETCS data to dynamically adjust train spacing and speeds, improving punctuality to 98.7% while reducing energy costs by 12%.",
+    status: "New",
+    used_in_newsletter: null,
+    date_used: null,
+    notes: ""
+  },
+  {
+    news_id: "NEWS010",
+    title: "Poland Awards €1.2B Contract for ETCS Deployment on Core TEN-T Corridors",
+    date_added: "2025-11-11",
+    publish_date: "2025-11-10",
+    article_id: "PL-PKP-2025-045",
+    tags: ["Poland", "PKP", "Infrastructure", "TEN-T"],
+    categories: ["Infrastructure", "Technology"],
+    source_url: "https://example.com/poland-etcs-contract",
+    author: "PKP PLK Press",
+    summary: "Polish infrastructure manager PKP PLK awards massive contract for ETCS Level 2 installation on 1,200 km of TEN-T core network corridors.",
+    full_content: "PKP PLK, Poland's railway infrastructure manager, has awarded a consortium led by Thales and Bombardier a €1.2 billion contract to install ETCS Level 2 on 1,200 kilometers of track forming part of the Trans-European Transport Network (TEN-T) core corridors. The project covers the critical routes linking Warsaw to Berlin, Vienna, and the Baltic ports. Installation will occur between 2026 and 2030, with the work coordinated to minimize disruption to both passenger and freight services. The EU is co-financing 50% of the project through the Connecting Europe Facility. Upon completion, trains will be able to run at up to 200 km/h on upgraded sections, compared to the current 160 km/h maximum.",
+    status: "New",
+    used_in_newsletter: null,
+    date_used: null,
+    notes: ""
+  }
+];
+
+// Status options
+export const STATUS_OPTIONS = ["New", "Selected", "Used", "Archived"];
+
+// Category options
+export const CATEGORY_OPTIONS = [
+  "Infrastructure",
+  "Technology",
+  "Rolling Stock",
+  "Policy",
+  "Safety",
+  "Operations"
+];
+
+// Tag suggestions (countries, companies, keywords)
+export const TAG_SUGGESTIONS = [
+  "EU", "UK", "Germany", "France", "Spain", "Switzerland", "Poland", "India", "Australia",
+  "ETCS", "Signaling", "Safety", "Deployment", "Retrofit", "Funding",
+  "Siemens", "Alstom", "Thales", "Bombardier", "Network Rail", "Deutsche Bahn"
+];
