@@ -1,0 +1,70 @@
+==================================================
+  RAILWAY NEWSLETTER GENERATOR - GIT COMMANDS
+==================================================
+
+FIRST TIME SETUP
+----------------
+
+1. Clone the repository:
+   git clone https://github.com/CosmicExplorer221/newsletter-weekly.git
+
+2. Navigate into directory:
+   cd newsletter-weekly
+
+3. Checkout development branch:
+   git checkout claude/railway-newsletter-generator-01Vn42s9Q7HjHvQonMirjWLT
+
+4. Install dependencies and run:
+   Double-click start.bat
+
+
+DAILY UPDATES
+-------------
+
+Pull latest changes:
+   git pull origin claude/railway-newsletter-generator-01Vn42s9Q7HjHvQonMirjWLT
+
+Or simply run:
+   update.bat
+
+
+USEFUL COMMANDS
+---------------
+
+Check current branch:
+   git branch
+
+Check status:
+   git status
+
+View recent commits:
+   git log --oneline -10
+
+Fetch without merging:
+   git fetch origin
+
+See what changed:
+   git diff
+
+Discard local changes (WARNING: loses your work):
+   git reset --hard origin/claude/railway-newsletter-generator-01Vn42s9Q7HjHvQonMirjWLT
+
+
+BRANCH NAME
+-----------
+claude/railway-newsletter-generator-01Vn42s9Q7HjHvQonMirjWLT
+
+
+REPOSITORY URL
+--------------
+https://github.com/CosmicExplorer221/newsletter-weekly
+
+
+QUICK START
+-----------
+1. Clone repo ↑
+2. Run start.bat
+3. Add Claude API key in Settings
+4. Start generating newsletters!
+
+==================================================
